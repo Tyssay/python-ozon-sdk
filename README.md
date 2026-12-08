@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="web/readme-banner.svg" width="500" alt="seller.sdk — Ozon Seller API for Python">
+  <img src="web/py-ozon-wordmark.png" width="500" alt="py-ozon — Ozon Seller API for Python">
   <h1>Python SDK and CLI for the Ozon Seller API</h1>
   <p>A clean, practical toolkit for integrating Ozon Seller workflows into Python applications.</p>
 </div>

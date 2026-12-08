@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="web/readme-banner.svg" width="500" alt="seller.sdk — Ozon Seller API Python SDK">
+  <img src="web/py-ozon-wordmark.png" width="500" alt="py-ozon — Ozon Seller API Python SDK">
   <h1>Ozon Seller API 的 Python SDK 与 CLI</h1>
   <p>简洁、实用的开发工具，帮助你在 Python 项目中接入 Ozon Seller API。</p>
 </div>
