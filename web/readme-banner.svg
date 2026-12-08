@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 132" role="img" aria-labelledby="title desc">
+  <title id="title">seller.sdk</title>
+  <desc id="desc">Ozon Seller SDK for Python</desc>
+  <rect x="18" y="31" width="70" height="70" rx="21" fill="#18201e"/>
+  <rect x="35" y="66" width="9" height="23" rx="2" fill="#d9f36a"/>
+  <rect x="49" y="49" width="9" height="40" rx="2" fill="#d9f36a"/>
+  <rect x="63" y="58" width="9" height="31" rx="2" fill="#d9f36a"/>
+  <text x="110" y="81" fill="#18201e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="53" font-weight="750" letter-spacing="-2.5">seller<tspan fill="#8a938e" font-weight="600">.sdk</tspan></text>
+  <text x="113" y="106" fill="#89918c" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="3.1">OZON SELLER API · PYTHON</text>
+</svg>

@@ -1,16 +1,21 @@
-# Ozon Seller SDK for Python
+<div align="center">
+  <img src="web/readme-banner.svg" width="500" alt="seller.sdk — Ozon Seller API Python SDK">
+  <h1>Ozon Seller API 的 Python SDK 与 CLI</h1>
+  <p>简洁、实用的开发工具，帮助你在 Python 项目中接入 Ozon Seller API。</p>
+</div>
 
-<p align="center">
-  <strong>面向 Python 的 Ozon Seller API 客户端</strong><br>
-  清晰的调用接口 · 完整的类型模型 · 可检索的 API 参考
-</p>
+---
 
-<p align="center">
+<div align="center">
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10 及以上"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-547a37?style=flat-square" alt="MIT 许可证"></a>
+  <a href="web/api.html"><img src="https://img.shields.io/badge/API-278%20methods-788b45?style=flat-square" alt="278 个 API 方法"></a>
+  <br><br>
+  <a href="README.md">English</a> ·
   <a href="web/index.html">项目介绍</a> ·
   <a href="web/api.html">API 参考</a> ·
-  <a href="README.md">English documentation</a> ·
-  <a href="LICENSE">MIT License</a>
-</p>
+  <a href="LICENSE">MIT 许可证</a>
+</div>
 
 ---
 
@@ -18,7 +23,7 @@
 
 `ozon-sdk` 为 Ozon Seller API 提供 Python 调用入口，覆盖仓库内目录中的 20 个服务、278 个公开方法及其请求与响应模型。你可以在 Python 程序中使用 SDK，也可以通过命令行直接发起 API 请求。
 
-接口目录、模型字段和枚举均可在 [在线式 API 参考页](web/api.html)中按服务检索。目录数据由本仓库维护，具体接口行为仍以 Ozon 当前 API 为准。
+接口目录、模型字段和枚举均可在 [可浏览的 API 参考页](web/api.html)中按服务检索。目录数据由本仓库维护，具体接口行为仍以 Ozon 当前 API 为准。
 
 ## 设计亮点
 

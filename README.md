@@ -1,16 +1,21 @@
-# Ozon Seller SDK for Python
+<div align="center">
+  <img src="web/readme-banner.svg" width="500" alt="seller.sdk — Ozon Seller API for Python">
+  <h1>Python SDK and CLI for the Ozon Seller API</h1>
+  <p>A clean, practical toolkit for integrating Ozon Seller workflows into Python applications.</p>
+</div>
 
-<p align="center">
-  <strong>A focused Python client for the Ozon Seller API.</strong><br>
-  Clean service interfaces · Typed data models · Searchable API reference
-</p>
+---
 
-<p align="center">
-  <a href="web/index.html">Overview</a> ·
-  <a href="web/api.html">API reference</a> ·
+<div align="center">
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10 and newer"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-547a37?style=flat-square" alt="MIT License"></a>
+  <a href="web/api.html"><img src="https://img.shields.io/badge/API-278%20methods-788b45?style=flat-square" alt="278 API methods"></a>
+  <br><br>
   <a href="README_CN.md">简体中文</a> ·
+  <a href="web/index.html">Project overview</a> ·
+  <a href="web/api.html">API reference</a> ·
   <a href="LICENSE">MIT License</a>
-</p>
+</div>
 
 ---
 
