@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f6">
+  <meta name="description" content="Ozon Seller API Python SDK 使用说明：服务模块、安装方式、请求示例和命令行用法。">
+  <title>Ozon Seller SDK — Python SDK 使用说明</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳转到正文</a>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Ozon Seller SDK 首页">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span>seller<span class="brand-muted">.sdk</span></span>
+      <span class="brand-python">PYTHON</span>
+    </a>
+    <button class="menu-toggle" aria-label="打开导航" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+    <nav id="site-nav" class="nav-links" aria-label="主导航">
+      <a href="#features">项目说明</a>
+      <a href="#services">服务模块</a>
+      <a href="#quickstart">安装与调用</a>
+      <a href="./api.html">API 参考</a>
+    </nav>
+    <a class="top-cta" href="#quickstart">查看用法 <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" id="top">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> Ozon Seller API · Python 客户端</div>
+        <h1>用 Python 调用<br><span>Ozon Seller API</span></h1>
+        <p class="hero-lead">这个 SDK 将卖家 API 按业务模块组织，提供请求与响应模型、HTTP 错误处理和命令行工具。下面说明安装方式、常见调用和当前接口目录。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#quickstart">查看安装步骤 <span aria-hidden="true">→</span></a>
+          <a class="button button-quiet" href="#services">查看服务模块 <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-meta"><span><i class="meta-check">✓</i> MIT 开源</span><span><i class="meta-check">✓</i> Python 3.10+</span><span><i class="meta-check">✓</i> 无运行时依赖</span></div>
+      </div>
+      <div class="hero-art" aria-label="Python SDK 请求代码示例">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-glow"></div>
+        <div class="code-window">
+          <div class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>quickstart.py</span><button class="copy-button" data-copy="hero-code" aria-label="复制代码">复制</button></div>
+          <pre id="hero-code"><code><span class="code-purple">from</span> ozon_sdk <span class="code-purple">import</span> Client
+
+client = Client(
+    <span class="code-green">"CLIENT_ID"</span>,
+    <span class="code-green">"API_KEY"</span>
+)
+
+products = client.product.get_product_list({
+    <span class="code-blue">"filter"</span>: {},
+    <span class="code-blue">"limit"</span>: <span class="code-orange">20</span>
+})
+
+<span class="code-comment"># Ready for your next idea.</span></code></pre>
+          <div class="code-footer"><span><i class="mini-pulse"></i> Python 调用示例</span><span>HTTPS · JSON</span></div>
+        </div>
+        <div class="floating-chip chip-top"><span class="chip-icon">↗</span> 278 个接口</div>
+        <div class="floating-chip chip-bottom"><span class="chip-icon chip-mint">⌘</span> 支持 Python 与 CLI</div>
+        <span class="art-star star-one">✳</span><span class="art-star star-two">✳</span>
+      </div>
+    </section>
+
+    <section class="stats shell" aria-label="SDK 项目数据">
+      <div class="stat"><strong>20</strong><span>业务服务模块</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><strong>278</strong><span>API 调用方法</span></div>
+      <div class="stat-divider"></div>
+        <div class="stat"><strong>1,160</strong><span>数据模型类型</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><strong>0</strong><span>SDK 运行时依赖</span></div>
+    </section>
+
+    <section class="section section-features" id="features">
+      <div class="shell">
+        <div class="section-heading">
+          <div><span class="section-kicker">项目说明</span><h2>围绕 API 调用，<br class="mobile-break">整理好常用结构。</h2></div>
+          <p>Python 移植版提供服务客户端、请求与响应模型、HTTP 传输层和命令行入口。接口目录来自项目内的 OpenAPI 快照。</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card feature-large">
+            <div class="feature-icon icon-lilac"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div>
+            <div><span class="card-index">01 / 服务目录</span><h3>按业务模块<br>组织 API 方法。</h3><p>当前目录包含商品、FBO、FBS、促销、评价等 20 个服务模块。模块与方法数按本仓库元数据统计。</p><a class="text-link" href="#services">浏览服务模块 <span>→</span></a></div>
+            <div class="feature-watermark">SDK</div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon icon-mint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.3c0 4.6 3.2 7.8 7.5 9.7 4.3-1.9 7.5-5.1 7.5-9.7V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <span class="card-index">02 / 配置与凭据</span><h3>按客户端或<br>单次请求配置。</h3><p>可设置 API 地址、超时和默认语言，也可在单次调用时指定语言。CLI 加密 profile 需要安装可选依赖。</p>
+            <div class="mini-tags"><span>请求语言</span><span>可选加密 profile</span></div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon icon-peach"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM8 9h8M8 12h5M8 15h8"/></svg></div>
+            <span class="card-index">03 / 调用与错误</span><h3>使用 Python 方法<br>与类型化模型。</h3><p>支持 snake_case 和 Go 风格方法名。API 错误提供状态码、错误码、服务端消息及详情。</p>
+            <div class="mini-tags"><span>typed models</span><span>APIError</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="shell">
+        <div class="section-heading services-heading">
+          <div><span class="section-kicker">接口目录</span><h2>按服务查找，<br class="mobile-break">快速定位调用入口。</h2></div>
+          <p>下面列出 SDK 当前包含的服务模块和方法数量。接口字段以仓库内的 OpenAPI 快照为参考。</p>
+        </div>
+        <div class="service-toolbar">
+          <label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg><input id="service-search" type="search" placeholder="搜索模块… 例如：商品、订单" autocomplete="off"><kbd>/</kbd></label>
+          <span class="result-count"><b id="visible-count">20</b> 个模块</span>
+        </div>
+        <div id="service-grid" class="service-grid">
+          <article class="service-card"><span class="service-icon icon-product">▦</span><span class="service-copy"><b>商品 Product</b><small>商品信息、属性与导入</small></span><span class="service-count">21</span></article>
+          <article class="service-card"><span class="service-icon icon-orders">◫</span><span class="service-copy"><b>FBO 订单</b><small>Ozon 仓配订单与发货</small></span><span class="service-count">48</span></article>
+          <article class="service-card"><span class="service-icon icon-orders">◧</span><span class="service-copy"><b>FBS 订单</b><small>自有仓发货与包裹</small></span><span class="service-count">42</span></article>
+          <article class="service-card"><span class="service-icon icon-promo">✳</span><span class="service-copy"><b>促销 Promo</b><small>活动、折扣与优惠券</small></span><span class="service-count">38</span></article>
+          <article class="service-card"><span class="service-icon icon-price">◈</span><span class="service-copy"><b>价格 Prices</b><small>商品价格与库存</small></span><span class="service-count">10</span></article>
+          <article class="service-card"><span class="service-icon icon-warehouse">⌂</span><span class="service-copy"><b>仓库 Warehouse</b><small>仓库与配送方式</small></span><span class="service-count">18</span></article>
+          <article class="service-card"><span class="service-icon icon-reviews">♡</span><span class="service-copy"><b>评价 Review</b><small>评价、问答与评论</small></span><span class="service-count">16</span></article>
+          <article class="service-card"><span class="service-icon icon-finance">⌁</span><span class="service-copy"><b>定价策略 Pricing</b><small>策略与竞品信息</small></span><span class="service-count">12</span></article>
+          <article class="service-card"><span class="service-icon icon-delivery">↗</span><span class="service-copy"><b>退货 Returns</b><small>退货与取消申请</small></span><span class="service-count">7</span></article>
+          <article class="service-card"><span class="service-icon icon-finance">▤</span><span class="service-copy"><b>财务 Finance</b><small>交易与结算报告</small></span><span class="service-count">6</span></article>
+          <article class="service-card"><span class="service-icon icon-chat">◌</span><span class="service-copy"><b>聊天 Chat</b><small>买家消息与会话</small></span><span class="service-count">6</span></article>
+          <article class="service-card"><span class="service-icon icon-delivery">⇢</span><span class="service-copy"><b>物流 Delivery</b><small>配送区域与多边形</small></span><span class="service-count">2</span></article>
+          <article class="service-card"><span class="service-icon icon-category">⌕</span><span class="service-copy"><b>类目 Category</b><small>类目树与属性字典</small></span><span class="service-count">4</span></article>
+          <article class="service-card"><span class="service-icon icon-report">▧</span><span class="service-copy"><b>报告 Report</b><small>报表创建与查询</small></span><span class="service-count">8</span></article>
+          <article class="service-card"><span class="service-icon icon-premium">✦</span><span class="service-copy"><b>Premium</b><small>分析数据与搜索趋势</small></span><span class="service-count">7</span></article>
+          <article class="service-card"><span class="service-icon icon-beta">⌘</span><span class="service-copy"><b>Beta</b><small>实验性与扩展 API</small></span><span class="service-count">17</span></article>
+          <article class="service-card"><span class="service-icon icon-barcode">▥</span><span class="service-copy"><b>条码 Barcode</b><small>生成与管理条码</small></span><span class="service-count">3</span></article>
+          <article class="service-card"><span class="service-icon icon-pass">▣</span><span class="service-copy"><b>通行证 Pass</b><small>入场与退货通行证</small></span><span class="service-count">8</span></article>
+          <article class="service-card"><span class="service-icon icon-rating">◎</span><span class="service-copy"><b>评分 Rating</b><small>FBS 服务质量评分</small></span><span class="service-count">2</span></article>
+          <article class="service-card"><span class="service-icon icon-seller">◉</span><span class="service-copy"><b>卖家 Seller</b><small>店铺信息与权限</small></span><span class="service-count">3</span></article>
+        </div>
+        <p id="empty-state" class="empty-state" hidden>没有找到相关模块，换个关键词试试。</p>
+        <div class="service-note"><span class="note-spark">✳</span><span>目录基于本仓库生成，方法数包含 SDK 暴露的兼容方法；它不代表 Ozon 当前在线接口总量。<a href="./api.html">打开 API 参考 <span>→</span></a> · <a href="../README_CN.md">安装与 CLI 说明</a></span></div>
+      </div>
+    </section>
+
+    <section class="section quickstart-section" id="quickstart">
+      <div class="shell quickstart-layout">
+        <div class="quickstart-copy"><span class="section-kicker">快速开始</span><h2>克隆仓库，<br>从项目根目录安装。</h2><p>当前包通过源码安装；尚未发布到 PyPI。CLI 的加密 profile 功能需要可选依赖。</p><div class="install-line"><code>python -m pip install .</code><button class="copy-button light-copy" data-copy="install-command" aria-label="复制安装命令">复制</button><span id="install-command" class="visually-hidden">python -m pip install .</span></div><a class="text-link quickstart-doc" href="../README_CN.md">阅读完整使用说明 <span>→</span></a></div>
+        <div class="snippet-card">
+          <div class="snippet-tabs" role="tablist" aria-label="选择快速开始方式"><button class="snippet-tab is-active" role="tab" aria-selected="true" data-tab="python">Python SDK</button><button class="snippet-tab" role="tab" aria-selected="false" data-tab="cli">命令行 CLI</button><span class="snippet-lang">PYTHON</span></div>
+          <div class="snippet-panel is-active" id="panel-python" role="tabpanel"><div class="snippet-topline"><span>获取商品列表</span><button class="copy-button" data-copy="python-snippet" aria-label="复制 Python 示例">复制</button></div><pre id="python-snippet"><code><span class="code-purple">from</span> ozon_sdk <span class="code-purple">import</span> Client
+
+client = Client(
+    <span class="code-green">"CLIENT_ID"</span>,
+    <span class="code-green">"API_KEY"</span>
+)
+
+response = client.product.get_product_list({
+    <span class="code-blue">"filter"</span>: {},
+    <span class="code-blue">"limit"</span>: <span class="code-orange">20</span>
+})
+
+<span class="code-purple">for</span> item <span class="code-purple">in</span> response.result.items:
+    print(item.offer_id)</code></pre></div>
+          <div class="snippet-panel" id="panel-cli" role="tabpanel" hidden><div class="snippet-topline"><span>无需编写额外脚本</span><button class="copy-button" data-copy="cli-snippet" aria-label="复制 CLI 示例">复制</button></div><pre id="cli-snippet"><code><span class="code-comment"># PowerShell：设置凭据</span>
+$env:OZON_CLIENT_ID = <span class="code-green">"CLIENT_ID"</span>
+$env:OZON_API_KEY = <span class="code-green">"API_KEY"</span>
+
+<span class="code-comment"># 查看可用服务与调用方法</span>
+ozon list Product
+
+<span class="code-comment"># 发起 API 请求</span>
+ozon call --data <span class="code-green">'{"limit":20,"filter":{}}'</span> `
+  Product GetProductList</code></pre></div>
+          <div class="snippet-status"><span><i class="mini-pulse"></i> 零运行时依赖 · 类型化模型 · SDK + CLI</span><span>MIT LICENSE</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing shell">
+      <div class="closing-orb orb-a"></div><div class="closing-orb orb-b"></div>
+      <div class="closing-content"><span class="section-kicker">继续阅读</span><h2>查看详细用法与接口信息。</h2><p>完整文档说明安装、Python 调用、异常、CLI 参数及当前接口目录。</p><div class="hero-actions"><a class="button button-light" href="../README_CN.md">打开完整文档 <span>→</span></a><a class="button button-outline" href="https://github.com/QuoVadis86/go-ozon-sdk" target="_blank" rel="noreferrer">查看 Go 上游项目 <span>↗</span></a></div></div>
+      <div class="closing-mark" aria-hidden="true">o.</div>
+    </section>
+  </main>
+  <footer class="footer shell"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span>seller<span class="brand-muted">.sdk</span></span></a><span>Python 移植版 · 当前接口以仓库快照为准</span><div><a href="../README_CN.md">文档</a><a href="../LICENSE">MIT License</a><a href="https://github.com/QuoVadis86/go-ozon-sdk" target="_blank" rel="noreferrer">Go 上游 ↗</a></div></footer>
+</body>
+</html>
